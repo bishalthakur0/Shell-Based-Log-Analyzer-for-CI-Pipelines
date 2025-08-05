@@ -1,0 +1,13 @@
+2023-10-27 10:00:01 INFO Starting build process...
+2023-10-27 10:00:05 ERROR NullPointerException at com.example.app.Service.doSomething(Service.java:45)
+2023-10-27 10:00:06 INFO Processing next step...
+2023-10-27 10:00:10 WARN Test 'LoginTest' failed. Retrying...
+2023-10-27 10:00:12 ERROR WebDriverException: Element not found on page. (Session info: chrome=118.0.5993.88)
+2023-10-27 10:00:15 INFO Build completed with errors.
+2023-10-27 10:00:20 ERROR Connection refused: no further information
+2023-10-27 10:00:22 INFO Another test failed, inconsistent pass/fail results.
+2023-10-27 10:00:25 ERROR java.lang.RuntimeException: Failed to initialize
+	at com.example.app.Main.init(Main.java:20)
+	at com.example.app.Main.main(Main.java:10)
+2023-10-27 10:00:30 ERROR TimeoutException: Waited 30 seconds for element to be clickable.
+2023-10-27 10:00:35 INFO Finalizing report.
